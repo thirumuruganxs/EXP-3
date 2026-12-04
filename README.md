@@ -1,4 +1,10 @@
-# EXPERIMENT NO. 3 - Staircase Wiring
+## EXPERIMENT NO. 3 – STAIRCASE WIRING
+
+| **Name:** |THIRUMURUGAN K M S| **Reg. No.:** |212226040580|
+|---|---|---|---|
+| **Date:** |07/10/26| **Batch / Section:** |26ODJ102|
+
+---
 
 ## Aim
 
